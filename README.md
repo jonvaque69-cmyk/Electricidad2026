@@ -3,6 +3,7 @@
 ![Días con demanda superior a 800 GWh por año](docs/portada_800gwh.png)
 
 
+
 Análisis de Demanda, Generación y Clima Eléctrico en España (2023–2026)
 
 # La electricidad en Data
